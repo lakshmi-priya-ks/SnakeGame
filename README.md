@@ -18,3 +18,7 @@
 ### 🎮 How to Play
 1. Extract and run the `SnakeGame.exe`.
 2. Use Arrow Keys to move and collect food to grow!
+
+### 🎮 Gameplay Screenshots
+<img width="1920" height="1080" alt="Screenshot (335)" src="https://github.com/user-attachments/assets/8f9e7212-515d-43c6-a11b-17e489435ab4" />
+<img width="1920" height="1080" alt="Screenshot (334)" src="https://github.com/user-attachments/assets/1817954c-89ec-4348-b7c3-3e0bf6afcba4" />
